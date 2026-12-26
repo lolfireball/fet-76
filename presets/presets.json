@@ -1,0 +1,367 @@
+{
+  "presets": [
+    {
+      "name": "Default",
+      "number": 0,
+      "values": {
+        "input": -46.4,
+        "output": -8.3,
+        "attack": 3,
+        "release": 4,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Album Ready Vocal",
+      "values": {
+        "input": -36,
+        "output": -16,
+        "attack": 1,
+        "release": 7,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Lead Vocal Steady",
+      "values": {
+        "input": -38,
+        "output": -12,
+        "attack": 3,
+        "release": 5,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Rap Vocal Grip",
+      "values": {
+        "input": -29,
+        "output": -17.5,
+        "attack": 4,
+        "release": 7,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Smooth Vocal",
+      "values": {
+        "input": -42,
+        "output": -6,
+        "attack": 5,
+        "release": 2,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Soft Voice Slam",
+      "values": {
+        "input": -21,
+        "output": -19,
+        "attack": 3,
+        "release": 7,
+        "ratio": "20:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Attitude",
+      "values": {
+        "input": -27,
+        "output": -20,
+        "attack": 7,
+        "release": 7,
+        "ratio": "All"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Backgrounds",
+      "values": {
+        "input": -36.5,
+        "output": -14,
+        "attack": 5.8,
+        "release": 1.8,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Bite",
+      "values": {
+        "input": -30,
+        "output": -16,
+        "attack": 6,
+        "release": 7,
+        "ratio": "12:1"
+      }
+    },
+    {
+      "folder": "Vocals",
+      "name": "Vocal Up Front",
+      "values": {
+        "input": -30,
+        "output": -17,
+        "attack": 3,
+        "release": 7,
+        "ratio": "12:1"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Fat and Warm",
+      "values": {
+        "input": -36,
+        "output": -17,
+        "attack": 5.8,
+        "release": 5.8,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Growl",
+      "values": {
+        "input": -28.5,
+        "output": -19,
+        "attack": 7,
+        "release": 7,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Hold",
+      "values": {
+        "input": -31,
+        "output": -18,
+        "attack": 4,
+        "release": 4.5,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass In Your Face",
+      "values": {
+        "input": -30,
+        "output": -17.5,
+        "attack": 4,
+        "release": 6.7,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Bass",
+      "name": "Bass Limiter",
+      "values": {
+        "input": -28,
+        "output": -20,
+        "attack": 5.3,
+        "release": 5,
+        "ratio": "20:1"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "All Buttons Crush",
+      "values": {
+        "input": -11,
+        "output": -22,
+        "attack": 6.6,
+        "release": 7,
+        "ratio": "All"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Kick Punch",
+      "values": {
+        "input": -32,
+        "output": -16.5,
+        "attack": 3,
+        "release": 6.2,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Overheads Hold",
+      "values": {
+        "input": -38,
+        "output": -13,
+        "attack": 5,
+        "release": 5.5,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Room All Buttons",
+      "values": {
+        "input": -25,
+        "output": -20,
+        "attack": 3,
+        "release": 6,
+        "ratio": "All"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Room Mics",
+      "values": {
+        "input": -29,
+        "output": -16.5,
+        "attack": 4,
+        "release": 5.5,
+        "ratio": "20:1"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Snare Crack",
+      "values": {
+        "input": -32,
+        "output": -16,
+        "attack": 1.5,
+        "release": 7,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Snare Smack",
+      "values": {
+        "input": -28,
+        "output": -17,
+        "attack": 5,
+        "release": 7,
+        "ratio": "20:1"
+      }
+    },
+    {
+      "folder": "Drums",
+      "name": "Thicker Drums",
+      "values": {
+        "input": -27,
+        "output": -18,
+        "attack": 2.6,
+        "release": 5.8,
+        "ratio": "20:1"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Electric Guitars",
+      "values": {
+        "input": -37,
+        "output": -15,
+        "attack": 2.7,
+        "release": 7,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Heavy Rhythm Guitar",
+      "values": {
+        "input": -36,
+        "output": -16,
+        "attack": 3.5,
+        "release": 6.5,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Guitar",
+      "name": "Lead Guitar",
+      "values": {
+        "input": -33,
+        "output": -16,
+        "attack": 2.2,
+        "release": 5.8,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Keys",
+      "name": "Electric Piano",
+      "values": {
+        "input": -37,
+        "output": -15,
+        "attack": 2,
+        "release": 5.4,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Keys",
+      "name": "Endless Piano",
+      "values": {
+        "input": -29,
+        "output": -15,
+        "attack": 3,
+        "release": 1,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Keys",
+      "name": "Piano Beauty",
+      "values": {
+        "input": -36,
+        "output": -15.5,
+        "attack": 3,
+        "release": 5.5,
+        "ratio": "8:1"
+      }
+    },
+    {
+      "folder": "Keys",
+      "name": "Synth and Keys",
+      "values": {
+        "input": -38,
+        "output": -13,
+        "attack": 5.8,
+        "release": 6.5,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Drum Bus",
+      "values": {
+        "input": -38,
+        "output": -12.5,
+        "attack": 2.8,
+        "release": 5.7,
+        "ratio": "4:1"
+      }
+    },
+    {
+      "folder": "Bus",
+      "name": "Peak Stop",
+      "values": {
+        "input": -37,
+        "output": -16.5,
+        "attack": 7,
+        "release": 6,
+        "ratio": "20:1"
+      }
+    },
+    {
+      "folder": "Chains",
+      "name": "Peaks Before Opto",
+      "values": {
+        "input": -36,
+        "output": -14,
+        "attack": 7,
+        "release": 7,
+        "ratio": "8:1"
+      }
+    }
+  ]
+}

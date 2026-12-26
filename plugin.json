@@ -1,0 +1,28 @@
+{
+  "name": "FET 76",
+  "manufacturer": "lolfireball",
+  "version": "0.2.2",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "LHA4",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "FET 76",
+  "knobs": [
+    { "parameter": 1, "label": "Input" },
+    { "parameter": 0, "label": "Output" },
+    { "parameter": 4, "label": "Ratio" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 2, "label": "Attack" },
+    { "parameter": 3, "label": "Release" }
+  ],
+  "file32": "VST/fet-76-arm32.so",
+  "file64": "VST/fet-76-arm64.so",
+  "description": "FET compressor with four ratios and an all-buttons mode. Based on ASP 1976 by ClouDSP.",
+  "author": "lolfireball",
+  "url": "",
+  "license": "AGPL-3.0"
+}
