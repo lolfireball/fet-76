@@ -53,8 +53,8 @@ Changed files say so in their first line; notes marked `FET 76` in the source ex
 **The sound.** Compared with ClouDSP's code at the same settings, over all presets, long silences and 720 runs of random
 settings, automation and damaged input, the output differs by at most -108 dB relative to the signal.
 
-**Not confirmed on an MPC yet:** CPU use, how the needle looks in motion, and that the knobs follow a loaded preset. The
-rest was tested with the SDK's host simulator.
+**Tested** with the SDK's host simulator and by lolfireball on an MPC Live III, where everything worked. CPU use has not been
+measured on an MPC.
 
 ## The needle
 
